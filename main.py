@@ -1,7 +1,7 @@
-a = input("Please Enter a Word: ")
+a = input("Please Enter a Word in Capitals: ")
 
 for i in a:
-    if i == 'a':
+    if i == 'A':
         print("'A' is found")
         break
     else:
